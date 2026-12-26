@@ -1,0 +1,145 @@
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #151922;
+    font-family: Arial, sans-serif;
+}
+
+/* Main Calculator Container */
+.container {
+    width: 320px;
+    padding: 20px;
+    background-color: #252b36;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+}
+
+/* Heading */
+.container h2 {
+    color: white;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Display */
+.display {
+    height: 70px;
+    background-color: #151922;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    padding: 15px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    overflow: hidden;
+}
+
+.display span {
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+/* Buttons Section */
+.buttons {
+    display: flex;
+    gap: 10px;
+}
+
+/* Digits */
+.digits {
+    flex: 3;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+}
+
+/* Operators */
+.operators {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 8px;
+}
+
+/* Actions */
+.actions {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* Common Button Styling */
+button {
+    height: 48px;
+    border: none;
+    border-radius: 8px;
+    background-color: #3a4250;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* Button Hover */
+button:hover {
+    background-color: #566174;
+    transform: scale(1.04);
+}
+
+/* Button Active */
+button:active {
+    transform: scale(0.95);
+}
+
+/* Operators */
+.operators button {
+    background-color: #e69a35;
+}
+
+.operators button:hover {
+    background-color: #f5b451;
+}
+
+/* Action Buttons */
+#clear {
+    background-color: #d9534f;
+}
+
+#backspace {
+    background-color: #64748b;
+}
+
+#calculate {
+    background-color: #16a36a;
+    flex: 1;
+}
+
+.actions button:hover {
+    filter: brightness(1.15);
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+/* Responsive */
+@media (max-width: 400px) {
+    .container {
+        width: 90%;
+    }
+}

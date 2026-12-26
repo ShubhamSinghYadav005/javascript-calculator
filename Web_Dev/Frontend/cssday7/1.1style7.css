@@ -1,0 +1,37 @@
+div{
+    height: 200px;
+    width: 500px;
+    background-color: antiquewhite;
+    /* Using border shorthand to write the given border in one line  */
+    /* border-width: 5px;
+        border-style: solid;
+        border-color: black; */
+    border : 5px solid rgb(10, 36, 1);
+    border-top-color: rgb(65, 4, 151);
+    border-top-style:solid;
+
+    border-radius: 20px;
+    padding-right: 20px;
+    padding-left:20px;
+    padding-bottom: 20px;
+    padding-top:10px;
+
+    margin: 10px;
+}
+h1{
+    /* border-width:2px;
+    border-style: dashed;
+    border-color: darkgreen); */
+    border:2px dashed darkgreen;
+}
+button{
+    border-radius: 8px;
+
+    border-width: 2px;
+    border-color:blue;
+    border-style:solid;
+
+    padding:2px;
+    margin: 10px;
+
+}

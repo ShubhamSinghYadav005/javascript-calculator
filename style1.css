@@ -1,0 +1,63 @@
+*{
+    font-family: 'Courier New', Courier, monospace;
+    background-color: rgb(247, 246, 246);
+}
+h1,h3{
+    color: #b92b27;
+}
+#login{
+    background-color: white;
+}
+#signup{
+    background-color: #b92b27;
+    color : white;  
+}
+.upvote {
+    background-color: #0f3d16;
+    color:aliceblue;
+}
+
+#myid p{
+    color:rgb(5, 126, 5);
+    font-family:sans-serif;
+    
+}
+.upvote+button{   /* Agar kisi ek ki pehchan hai kisi se to uske baad wale ko isse acces kar skte hai */
+    background-color: blue;
+    color:#f59b98
+}
+button:hover{   /* generally ye id walo pe kaam nhi krta */
+    background-color: black;
+    color: yellow;
+}
+h3:hover{
+    text-decoration:underline;
+}
+button:active{
+    background-color: #d7a2a0;
+    color: black;
+}
+p:active{
+    color:#218731;
+    font-size: large;
+    font-weight: 800;
+}
+input[type=radio]:checked + label{
+    color : green;
+    font-size: larger;
+}
+div input[type=text]{
+    color:#218731;
+}
+div input[type=password]{
+    color:red;
+}
+h1::first-letter{
+    color:#218731;
+}
+p::selection{
+    background-color: rgb(224, 148, 224);
+}
+p::first-line{
+    color:#f59b98;
+}

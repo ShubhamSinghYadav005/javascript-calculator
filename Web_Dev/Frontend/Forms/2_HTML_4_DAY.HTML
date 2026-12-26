@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Tables and Forms Practice</title>
+</head>
+<body>
+
+      <!-- Forms & Input Elements -->
+    <h1>Registration Form (Form Example)</h1>
+    <form action="#" method="POST">
+
+        <!-- 06-07. Input & Placeholders -->
+        <div>
+            <label for="username">Full Name:</label>
+            <input type="text" id="username" name="fullName" placeholder="John Doe" required>
+        </div>
+        <br>
+
+        <!-- 11. Checkbox Element -->
+        <div>
+            <label>Interests:</label><br>
+            <input type="checkbox" id="html" name="interest" value="HTML">
+            <label for="html">HTML</label><br>
+            <input type="checkbox" id="css" name="interest" value="CSS">
+            <label for="css">CSS</label>
+        </div>
+        <br>
+
+        <!-- 12. Radio Element (Share the same 'name' attribute) -->
+        <div>
+            <label>Experience Level:</label><br>
+            <input type="radio" id="beginner" name="level" value="beginner">
+            <label for="beginner">Beginner</label><br>
+            <input type="radio" id="advanced" name="level" value="advanced">
+            <label for="advanced">Advanced</label>
+        </div>
+        <br>
+
+        <!-- 13. Select Element -->
+        <div>
+            <label for="country">Country:</label>
+            <select id="country" name="country">
+                <option value="us">United States</option>
+                <option value="in">India</option>
+                <option value="uk">United Kingdom</option>
+            </select>
+        </div>
+        <br>
+
+        <!-- 14. Range Element -->
+        <div>
+            <label for="satisfaction">Confidence Level (1-10):</label>
+            <input type="range" id="satisfaction" name="confidence" min="1" max="10">
+        </div>
+        <br>
+
+        <!-- 15. Text Area Element -->
+        <div>
+            <label for="comments">Comments / Notes:</label><br>
+            <textarea id="comments" name="userComments" rows="4" cols="30" placeholder="Write your thoughts here..."></textarea>
+        </div>
+        <br>
+
+        <!-- 08. Button Element -->
+        <div>
+            <button type="submit">Submit Form</button>
+            <button type="reset">Reset Form</button>
+        </div>
+
+    </form>
+
+</body>
+</html>

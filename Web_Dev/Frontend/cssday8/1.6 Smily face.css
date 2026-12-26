@@ -1,0 +1,38 @@
+#face{
+    height: 400px;
+    width: 400px;
+    background-color: rgb(244, 153, 8);
+    border-radius: 50%;
+    position: relative;  /* ab iske chile jo abs honge iske relative me positioned honge */
+    left: 300px;
+    top: 100px;
+}
+#eye1{
+    height: 40px;
+    width: 60px;
+    background-color: black;
+    position: absolute;
+    display: inline-block;
+    left:110px;
+    top:130px;
+    border-radius: 50%;
+}
+#eye2{
+    height: 40px;
+    width: 60px;
+    background-color: black;
+    position: absolute;
+    display: inline-block;
+    left:230px;
+    top:130px;
+    border-radius: 50%;
+}
+#mouth{  /* moustache */
+    height: 50px;
+    width: 160px;
+    background-color: rgb(54, 4, 4);
+    position:absolute;
+    border-radius: 10px 10px 50% 50%;
+    left:120px;
+    top:280px;
+}

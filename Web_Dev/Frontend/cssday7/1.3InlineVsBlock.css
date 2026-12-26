@@ -1,0 +1,17 @@
+h1{
+    /* This is a block elements  */
+    height: 200px;
+    width: 200px;
+    background-color: blanchedalmond;
+    margin:10px;
+    padding:20px;
+}
+
+span{
+    height: 200px;
+    width: 200px;
+    background-color: blanchedalmond;
+    /* display:block; */
+    margin:10px;
+    padding:20px;
+}

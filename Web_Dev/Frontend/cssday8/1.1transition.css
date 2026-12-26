@@ -1,0 +1,16 @@
+div{
+    height: 400px;
+    width: 400px;
+    background-color: aqua;
+    margin:0 auto;
+    transition-duration:1s ;
+    transition-delay:0.5s ;   /* ye batata hai kitne der baad change start hoga*/
+}
+
+div:hover{
+    margin-top:500px;
+    height: 400px;
+    width: 400px;
+    background-color: black;
+    border-radius: 50%;
+}

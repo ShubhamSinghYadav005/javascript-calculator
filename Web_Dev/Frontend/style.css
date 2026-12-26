@@ -1,0 +1,52 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== BODY ===== */
+body {
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    color: #333333;
+    line-height: 1.6;
+    background-color: #f9f9f9;
+    text-align:center;
+}
+/* ===== HEADINGS ===== */
+h1 {
+    font-size: 48px;
+    font-weight: 700;
+    color: #1a1a2e;
+    text-align: center;
+    text-transform: capitalize;
+    letter-spacing: 2px;
+}
+
+h2 {
+    font-size: 28px;
+    font-weight: 600;
+    color: #16213e;
+}
+
+/* ===== PARAGRAPH ===== */
+p {
+    font-size: 16px;
+    color: #555555;
+    line-height: 1.6;
+}
+
+/* ===== HEADER ===== */
+#mainHeader {
+    background-color: navy;
+}
+
+/* ===== CLASSES ===== */
+.main-title {
+    color: white;
+}
+
+.section-box {
+    background-color: lightyellow;
+}
